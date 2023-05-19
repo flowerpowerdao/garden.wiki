@@ -1,1 +1,1 @@
-Welcome to the garden wiki!
+[Specification](/Specification)
