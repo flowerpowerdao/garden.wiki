@@ -1,1 +1,1 @@
-[Specification](/Specification)
+[Specification](Specification)
