@@ -1,4 +1,3 @@
-# staking
 ## internals
 ### minting
 - each year x amount of tokens are minted in total 
